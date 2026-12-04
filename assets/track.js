@@ -38,6 +38,7 @@
     if(/^\/teardown/.test(href))track('cta_click',{link_text:text,cta_target:'teardown_page'});
     else if(/^\/work-with-me/.test(href))track('cta_click',{link_text:text,cta_target:'enquiry_page'});
     else if(href.indexOf('meetings-eu1.hubspot.com')>-1)track('booking_link_click',{link_text:text});
+    else if(href.indexOf('link.payoneer.com')>-1)track('pay_click',{link_text:text});
     else if(href.indexOf('tally.so')>-1)track('leak_check_click',{link_text:text});
     else if(href.indexOf('mailto:')===0)track('email_click',{link_text:text});
   },true);

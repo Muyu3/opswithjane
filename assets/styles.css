@@ -139,3 +139,5 @@ footer a{margin-left:0}
 .check li{padding-left:1.4rem;position:relative;margin-bottom:.45rem;color:var(--mute)}
 .check li::before{content:"\2713";position:absolute;left:0;color:#4f7a56;font-weight:700}
 .card h2 a{text-decoration:none}
+.paybox{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;background:#fff}
+.paybox p{max-width:440px}
