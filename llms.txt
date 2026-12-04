@@ -1,34 +1,41 @@
 # OpsWithJane
 
-> OpsWithJane is the practice of Jane Kenda, a client onboarding systems specialist based in Nairobi, Kenya. She designs and builds client onboarding systems for marketing agency owners, working remotely with marketing agencies in the United States.
+> OpsWithJane is the practice of Jane Kenda, a client onboarding systems specialist based in Nairobi, Kenya. She designs and builds client onboarding systems for founder-led agencies of 3 to 15 people in the US Sun Belt (Florida, Austin, Dallas-Fort Worth) and London.
 
-Jane builds everything that happens between a client saying yes and a team being ready to deliver: intake, contract, payment, welcome, asset and access collection, internal handover, status tracking and quiet-client follow-up. She builds inside the platform the agency already uses, and the agency owns the system and its documentation.
+Jane builds everything that happens between a client saying yes and a team being ready to deliver: intake, contract, payment, welcome, asset and login collection, internal handover, status tracking and quiet-client follow-up. She builds inside the platform the agency already uses, and the agency owns the system and its documentation. Every build starts with a paid Onboarding Teardown.
 
-- Tools: GoHighLevel, HubSpot, Dubsado, Airtable, Asana, ClickUp, Zapier, Make
-- Best fit: marketing agencies of 1 to 15 people that still onboard new clients by hand
+- Best fit: agencies of 3 to 15 people winning 8 to 30 new clients a year, with 2 or more service lines and a CRM already in place, where the founder still sends contracts, chases intake forms and briefs the team
+- Not a fit: solo freelancers, agencies of 20+ with an ops manager, buyers looking for a cheap snapshot file
+- Tools: GoHighLevel, HubSpot, Dubsado, Pipedrive, Airtable, Asana, ClickUp, Teamwork, Zapier, Make
 - Credentials: HubSpot CRM certified, BSc Mathematics (University of Nairobi), ALX Virtual Assistant Programme
 - Contact: opswithjane@gmail.com
 
-## Packages
+## Packages (US / UK)
 
-One-time project prices in US dollars. Scope is agreed in writing before work starts. Third-party software fees are separate.
+Scope is agreed in writing before any build starts. Third-party software fees are separate. Payment by invoice through Payoneer or Paystack.
 
-- Onboarding Audit & Blueprint, $150: a review of how clients are onboarded today, the gaps and delays ranked, and a written blueprint of the system to build.
-- Client Onboarding System, $650: everything in the audit, plus intake, contract, payment and welcome automated, with internal handover to the agency's project tool.
-- Advanced Onboarding Infrastructure, $1,500: everything in the Client Onboarding System, plus asset and access collection, status tracking, quiet-client follow-up and full documentation.
-
-## Free tool
-
-- [The Onboarding Leak Check](https://tally.so/r/rDaPAl): 8 questions, about 2 minutes, showing where an agency's client onboarding loses time, momentum and goodwill.
+- Onboarding Leak Check, free: 8 questions, about 2 minutes.
+- Onboarding Teardown, $500 / £450: 90-minute walkthrough, stalls ranked by cost, written blueprint, Loom for the team, delivered in 5 working days. Credited against a build booked within 60 days.
+- Signature-to-Delivery System, $2,500 / £1,950: intake, contract, payment, welcome sequence, asset and login collection with reminders, project and brief creation in ClickUp or Asana, status view, SOPs, 30-day fix window. 2 to 3 weeks.
+- Agency Onboarding OS, $5,500 / £4,500: everything in the core build plus status dashboard, quiet-client escalation, service-line branches, team training and 60 days of support.
+- Onboarding Care Plan, $450 / £375 a month: monitoring, fixes, monthly ops review, priority support.
+- Quarterly ops review for past clients, $750.
+- Founding clients: first 5 agencies at $1,950 core or $4,500 OS in exchange for a named case study, testimonial, 2 introductions and logo permission. Open until 31 March 2027.
+- Partners: white-label builds at $1,750 per build (3-build minimum within 90 days) or a 15% referral fee.
 
 ## Pages
 
-- [Home](https://www.opswithjane.com/): what Jane builds, packages, testimonials and FAQ
-- [Services](https://www.opswithjane.com/services): full scope of each package and terms
-- [Systems in Practice](https://www.opswithjane.com/systems-in-practice): portfolio and case studies
-- [About Jane](https://www.opswithjane.com/about): background, story and who is a good fit
-- [Insights](https://www.opswithjane.com/insights): writing on client onboarding and agency operations
-- [Work With Me](https://www.opswithjane.com/work-with-me): enquiry form and discovery call booking
+- [Home](https://www.opswithjane.com/)
+- [Services and pricing](https://www.opswithjane.com/services)
+- [Onboarding Teardown](https://www.opswithjane.com/teardown)
+- [US agencies](https://www.opswithjane.com/us-agencies)
+- [London agencies](https://www.opswithjane.com/london-agencies)
+- [Partners](https://www.opswithjane.com/partners)
+- [Systems in Practice](https://www.opswithjane.com/systems-in-practice)
+- [About Jane](https://www.opswithjane.com/about)
+- [Insights](https://www.opswithjane.com/insights)
+- [Work With Me](https://www.opswithjane.com/work-with-me)
+- [Onboarding Leak Check](https://tally.so/r/rDaPAl)
 
 ## Elsewhere
 
