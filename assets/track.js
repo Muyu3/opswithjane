@@ -35,7 +35,8 @@
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a');if(!a)return;
     var href=a.getAttribute('href')||'',text=(a.textContent||'').trim().slice(0,80);
-    if(/^\/work-with-me/.test(href))track('cta_click',{link_text:text,cta_target:'enquiry_page'});
+    if(/^\/teardown/.test(href))track('cta_click',{link_text:text,cta_target:'teardown_page'});
+    else if(/^\/work-with-me/.test(href))track('cta_click',{link_text:text,cta_target:'enquiry_page'});
     else if(href.indexOf('meetings-eu1.hubspot.com')>-1)track('booking_link_click',{link_text:text});
     else if(href.indexOf('tally.so')>-1)track('leak_check_click',{link_text:text});
     else if(href.indexOf('mailto:')===0)track('email_click',{link_text:text});
