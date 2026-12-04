@@ -131,3 +131,11 @@ footer a{margin-left:0}
 .founding p{margin-bottom:.6rem}
 .steps .cardlink{margin-top:.4rem}
 .pk .tag{align-self:flex-start}
+.byline{font-size:.85rem;color:var(--mute)}
+.article{max-width:760px}
+.article h2{font-size:1.35rem;margin:1.6rem 0 .5rem}
+.article p,.article li{color:var(--ink);font-size:1rem}
+.check{list-style:none;margin:.4rem 0 1rem}
+.check li{padding-left:1.4rem;position:relative;margin-bottom:.45rem;color:var(--mute)}
+.check li::before{content:"\2713";position:absolute;left:0;color:#4f7a56;font-weight:700}
+.card h2 a{text-decoration:none}
